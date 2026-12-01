@@ -210,6 +210,6 @@ a:hover .ac-decouvrir .fl { transform: translateX(3px); background: var(--or); c
 .ac-video .btn-gold { background: #fff; color: var(--noir); border-color: #fff; }
 .ac-video .btn-gold:hover { background: var(--or-clair); border-color: var(--or-clair); color: var(--noir); }
 
-/* Badge de l'accueil sur deux lignes : « Yaoundé · Washington » sous l'intitulé (01/12/2026) */
-.ac-badge-lieux { display: block; }
-.ac-badge:has(.ac-badge-lieux) { border-radius: 18px; line-height: 1.5; }
+/* Badges de l'accueil : « Yaoundé · Washington » dans un cadre à part, sous l'intitulé (01/12/2026) */
+.ac-badges { align-self: flex-start; display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }
+.ac-badges .ac-badge { margin: 0; }
