@@ -209,3 +209,7 @@ a:hover .ac-decouvrir .fl { transform: translateX(3px); background: var(--or); c
 @media (max-width: 900px) { .ac-video-grille { grid-template-columns: 1fr; gap: 32px; padding-top: 64px; padding-bottom: 64px; } }
 .ac-video .btn-gold { background: #fff; color: var(--noir); border-color: #fff; }
 .ac-video .btn-gold:hover { background: var(--or-clair); border-color: var(--or-clair); color: var(--noir); }
+
+/* Badge de l'accueil sur deux lignes : « Yaoundé · Washington » sous l'intitulé (01/12/2026) */
+.ac-badge-lieux { display: block; }
+.ac-badge:has(.ac-badge-lieux) { border-radius: 18px; line-height: 1.5; }
